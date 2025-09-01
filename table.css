@@ -1,0 +1,42 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+  table {
+      width: 80%;
+      border-collapse: separate;
+      margin: 20px auto;
+      font-family: Arial, sans-serif;
+      caption-side: top;
+    }
+
+    caption {
+      font-size: 20px;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+
+    th, td {
+      border: 1px solid #333;
+      padding: 8px;
+      text-align: center;
+      white-space: nowrap;
+    }
+     
+    td{
+       transition: all 0.5s;
+    }
+     td:hover{
+        background-color:rgb(196, 232, 255);
+        transform: scale(1.05);
+    }
+
+    th {
+      background-color: #444;
+      color: #fff;
+    }
+    tr:nth-of-type(odd):hover {
+      background-color: #f2f2f2;
+    }
+    
